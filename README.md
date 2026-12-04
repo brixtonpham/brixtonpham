@@ -11,7 +11,7 @@
     <!-- OSS-WORK:START -->
     Merged upstream in <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham">ARTEX</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham">solidcraft</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham">OpenSandbox</a>, <a href="https://github.com/MODSetter/SurfSense/pulls?q=is:pr%20author:brixtonpham">SurfSense</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/ersinkoc/phonebox/pulls?q=is:pr%20author:brixtonpham">phonebox</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">14 more</a>
     <!-- OSS-WORK:END --><br>
-    Python · TypeScript · Next.js · Cloudflare · Claude Code · MCP
+    Rust · Python · TypeScript · Go · Claude Code · MCP
   </samp>
 </p>
 
@@ -20,6 +20,10 @@
     <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">merged prs</a> ·
     <a href="https://github.com/brixtonpham?tab=repositories">repos</a>
   </samp>
+</p>
+
+<p align="left">
+  <a href="https://github.com/erkamyaman/rust-anything/commits?author=brixtonpham"><img alt="Rust Anything Contributor" src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/brixtonpham/badge.svg" /></a>
 </p>
 
 <details>
