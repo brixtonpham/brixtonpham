@@ -33,6 +33,10 @@
   <a href="https://github.com/erkamyaman/rust-anything/commits?author=brixtonpham"><img alt="Rust Anything Contributor" src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/brixtonpham/badge.svg" /></a>
 </p>
 
+<p align="left">
+  <sub><samp>2026-12-06 — handed almost the entire daily workflow over to an autonomous agent setup. smooth runs, clear roads, and the grit to go the distance.</samp></sub>
+</p>
+
 <details>
 <summary><samp>ô ăn quan</samp></summary>
 
