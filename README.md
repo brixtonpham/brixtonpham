@@ -15,7 +15,7 @@
 <p align="left">
   <samp>
     <!-- OSS-WORK:START -->
-    Merged upstream in <a href="https://github.com/wrong-nebula/sculta/pulls?q=is:pr%20author:brixtonpham">sculta</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham">OpenSandbox</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is:pr%20author:brixtonpham">oh-my-opencode-slim</a>, <a href="https://github.com/sqlfluff/sqlfluff/pulls?q=is:pr%20author:brixtonpham">sqlfluff</a>, <a href="https://github.com/superradcompany/microsandbox/pulls?q=is:pr%20author:brixtonpham">microsandbox</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">13 more</a>
+    Merged upstream in <a href="https://github.com/wrong-nebula/sculta/pulls?q=is:pr%20author:brixtonpham">sculta</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham">OpenSandbox</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is:pr%20author:brixtonpham">oh-my-opencode-slim</a>, <a href="https://github.com/sqlfluff/sqlfluff/pulls?q=is:pr%20author:brixtonpham">sqlfluff</a>, <a href="https://github.com/superradcompany/microsandbox/pulls?q=is:pr%20author:brixtonpham">microsandbox</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">12 more</a>
     <!-- OSS-WORK:END --><br>
     Rust · Python · TypeScript · Go · PyO3 · MCP
   </samp>
