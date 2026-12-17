@@ -61,22 +61,21 @@ jobs:
               break
             fi
 
-            # Force-push single-commit orphan game-state branch (zero SVG/JSON history bloat)
-            WORK="$RUNNER_TEMP/game-state-repo"
-            rm -rf "$WORK" && mkdir -p "$WORK"
-            cp "$STATE_DIR/state.json" "$STATE_DIR/board-light.svg" "$STATE_DIR/board-dark.svg" "$WORK/"
-            git -C "$WORK" init -q -b game-state
-            git -C "$WORK" config user.name "github-actions[bot]"
-            git -C "$WORK" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git -C "$WORK" add state.json board-light.svg board-dark.svg
-            git -C "$WORK" commit -q -m "oanquan: update board state"
-            git -C "$WORK" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
-            git -C "$WORK" push -q --force origin game-state
-
-            # Commit tiny README.md diff on main
+            # Commit and push README.md on main first so a push race never leaves game-state ahead of main
             git add README.md
             git commit -q -m "oanquan: ${ISSUE_TITLE} by @${ISSUE_USER}"
             if git push --quiet origin main; then
+              # Force-push single-commit orphan game-state branch (zero SVG/JSON history bloat)
+              WORK="$RUNNER_TEMP/game-state-repo"
+              rm -rf "$WORK" && mkdir -p "$WORK"
+              cp "$STATE_DIR/state.json" "$STATE_DIR/board-light.svg" "$STATE_DIR/board-dark.svg" "$WORK/"
+              git -C "$WORK" init -q -b game-state
+              git -C "$WORK" config user.name "github-actions[bot]"
+              git -C "$WORK" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git -C "$WORK" add state.json board-light.svg board-dark.svg
+              git -C "$WORK" commit -q -m "oanquan: update board state"
+              git -C "$WORK" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+              git -C "$WORK" push -q --force origin game-state
               break
             fi
             [ "$attempt" -eq 5 ] && { echo "Push race failed after 5 tries" >&2; exit 1; }

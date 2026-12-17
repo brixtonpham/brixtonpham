@@ -1,8 +1,9 @@
 """Update the inline OSS contribution line in README.md from public GitHub PRs.
 
 Uses only the Python standard library and public GitHub REST APIs so it works
-with the default Actions GITHUB_TOKEN (no PAT needed). Ranks named repos by
-GitHub star count (descending), breaking ties by most recent merge date.
+with the default Actions GITHUB_TOKEN (no PAT needed). Paginates through all
+public merged external PRs and ranks named repos by GitHub star count
+(descending), breaking ties by most recent merge date.
 """
 
 from __future__ import annotations
@@ -21,6 +22,7 @@ END_MARKER = "<!-- OSS-WORK:END -->"
 DEFAULT_USER = "brixtonpham"
 MIN_CREATED_DATE = "2026-01-01"
 MAX_NAMED_REPOS = 6
+MAX_SEARCH_PAGES = 10
 
 
 def _fetch_json(url: str, token: str | None) -> dict[str, Any]:
@@ -40,14 +42,33 @@ def _fetch_json(url: str, token: str | None) -> dict[str, Any]:
         raise
 
 
+def _search_all_pages(query: str, token: str | None) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    for page in range(1, MAX_SEARCH_PAGES + 1):
+        url = (
+            "https://api.github.com/search/issues?"
+            + urllib.parse.urlencode(
+                {"q": query, "sort": "updated", "per_page": 100, "page": page}
+            )
+        )
+        data = _fetch_json(url, token)
+        batch = list(data.get("items", []))
+        if not batch:
+            break
+        items.extend(batch)
+        total = int(data.get("total_count", len(items)))
+        if len(batch) < 100 or len(items) >= total:
+            break
+    return items
+
+
 def fetch_upstream_prs(username: str, token: str | None) -> list[dict[str, Any]]:
-    query = f"author:{username} is:pr is:public created:>={MIN_CREATED_DATE}"
-    url = (
-        "https://api.github.com/search/issues?"
-        + urllib.parse.urlencode({"q": query, "sort": "updated", "per_page": 100})
-    )
-    data = _fetch_json(url, token)
-    return list(data.get("items", []))
+    merged_q = f"author:{username} is:pr is:public is:merged -user:{username}"
+    items = _search_all_pages(merged_q, token)
+    if items:
+        return items
+    open_q = f"author:{username} is:pr is:public is:open -user:{username}"
+    return _search_all_pages(open_q, token)
 
 
 def fetch_repo_stars(repos: list[str], token: str | None) -> dict[str, int]:
@@ -93,9 +114,10 @@ def filter_and_sort_prs(items: list[dict[str, Any]], username: str) -> list[dict
     return merged + opened
 
 
-def _repo_link(repo: str, username: str) -> str:
+def _repo_link(repo: str, username: str, *, merged_only: bool = True) -> str:
     short = repo.split("/", 1)[-1]
-    q = urllib.parse.quote(f"is:pr author:{username}", safe=":")
+    query = f"is:pr author:{username}" + (" is:merged" if merged_only else "")
+    q = urllib.parse.quote(query, safe=":")
     return f'<a href="https://github.com/{repo}/pulls?q={q}">{short}</a>'
 
 
@@ -117,7 +139,8 @@ def render_oss_block(
     if not target:
         return "Contributing to open-source agent tools"
 
-    prefix = "Merged upstream in" if merged else "Contributing to"
+    merged_only = bool(merged)
+    prefix = "Merged upstream in" if merged_only else "Contributing to"
     latest_by_repo: dict[str, str] = {}
     for pr in target:
         repo = pr["repo"]
@@ -131,10 +154,10 @@ def render_oss_block(
         reverse=True,
     )
 
-    named = [_repo_link(r, username) for r in ranked[:MAX_NAMED_REPOS]]
+    named = [_repo_link(r, username, merged_only=merged_only) for r in ranked[:MAX_NAMED_REPOS]]
     extra = len(ranked) - len(named)
     if extra > 0:
-        state_q = "+is%3Amerged" if merged else "+is%3Aopen"
+        state_q = "+is%3Amerged" if merged_only else "+is%3Aopen"
         more_url = (
             f"https://github.com/pulls?q=is%3Apr+author%3A{urllib.parse.quote(username)}"
             f"{state_q}+-user%3A{urllib.parse.quote(username)}"
@@ -150,7 +173,7 @@ def update_readme(readme_path: Path, block: str) -> bool:
         raise ValueError(f"Missing {START_MARKER} / {END_MARKER} markers in {readme_path}")
     before, rest = current.split(START_MARKER, 1)
     _, after = rest.split(END_MARKER, 1)
-    updated = f"{before}{START_MARKER}\n    {block}\n    {END_MARKER}{after}"
+    updated = f"{before}{START_MARKER}\n  {block}\n  {END_MARKER}{after}"
     if updated == current:
         return False
     readme_path.write_text(updated, encoding="utf-8")
