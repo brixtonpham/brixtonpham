@@ -1,44 +1,187 @@
-<p align="left">
-  <samp>brixton · Rust systems & AI agent infra (sandboxes, evals, harnesses)</samp>
+# Hi 👋, I'm Pham Thanh Nam (Brixton)
+
+**Systems & AI Infrastructure Engineer** · **Rust / Python / TypeScript / Go** · **MCP & Agent Security** · **Open Source Contributor**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&center=true&color=00D4AA&width=620&lines=Rust+systems+%26+AI+agent+infrastructure;MCP+gateways%2C+replay+proxies+%26+sandboxes;PyO3+native+engines+%26+edge+SaaS+products" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&center=true&color=0F766E&width=620&lines=Rust+systems+%26+AI+agent+infrastructure;MCP+gateways%2C+replay+proxies+%26+sandboxes;PyO3+native+engines+%26+edge+SaaS+products" alt="Typing SVG" />
+  </picture>
 </p>
 
-<p align="left">
-  <samp>
-    PyPI drop-in Rust engines:
-    <a href="https://pypi.org/project/rsqlparse/">rsqlparse</a> ·
-    <a href="https://pypi.org/project/json-repair-rs/">json-repair-rs</a> ·
-    <a href="https://pypi.org/project/ftfy-rs/">ftfy-rs</a> ·
-    <a href="https://github.com/brixtonpham/jmespath-rs">jmespath-rs</a>
-  </samp>
+---
+
+## 🚀 About Me
+
+| | |
+|---|---|
+| **🎯 Focus** | Local-first **Rust** security & AI agent infra, native **PyO3** parsers, and end-to-end edge SaaS |
+| **🔒 Security & Evals** | MCP gateways, sandbox network/TLS boundaries, prompt-injection defenses, deterministic replay, and CV anti-spoofing |
+| **🤝 Open to** | Remote engineering roles & contracts worldwide — Rust/Python/TS/Go systems, AI agent/MCP infra, security, and browser/scraping automation |
+| **📫 Reach Me** | [brixtonpham.dev@gmail.com](mailto:brixtonpham.dev@gmail.com) · [X (@brixtonpham)](https://x.com/brixtonpham) · [Upwork](https://www.upwork.com/freelancers/brixtonpham) |
+| **🌍 Location** | Hanoi, Vietnam (UTC+7 · daily US & EU overlap) |
+| **⚡ Fun Fact** | Playable Vietnamese **Ô ăn quan** board at the bottom of this README powered by GitHub Actions |
+
+---
+
+## 🧪 My Own Systems & Shipped Products
+
+### Flagship Open-Source Systems
+
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [**wardbox**](https://github.com/brixtonpham/wardbox) | Zero-unsafe Rust local-first Mail & Calendar daemon, Unix CLI, and prompt-injection-hardened MCP gateway (`4 KB` MCP tool schema, `socks5h`/HTTP proxy routing, SHA-256 HITL outbox, `0.14–0.46 ms` offline Turso search) | `Rust` `MCP` `OAuth 2.1` `Turso` |
+| [**agentvcr**](https://github.com/brixtonpham/agentvcr) | `1.87 MiB` single-binary Rust (no async runtime) HTTP/SSE/stdio MCP flight recorder, `0.042 ms` p50 offline replayer, fault injector, fail-closed secret redactor, and semantic trajectory differ | `Rust` `MCP` `Proxy` `CI` |
+| [**silicon-face**](https://github.com/brixtonpham/silicon-face) | Apple Silicon real-time CV engine (`46.7 FPS`, Rust + Metal + CoreML + GPUI) paired with a 9-gate Python ONNX anti-deepfake forensics & liveness lab | `Rust` `Metal` `CoreML` `Python` `ONNX` |
+| [**blendfleet**](https://github.com/brixtonpham/blendfleet) | Distributed Blender render farm routing frames across ephemeral Google Colab, Kaggle, and local Apple Silicon / NVIDIA GPUs | `Python` `GPU` `Blender` |
+| [**spaceward**](https://github.com/brixtonpham/spaceward) | Native Swift macOS menu-bar utility to name desktops, snap windows with hotkeys, and monitor live free RAM | `Swift` `macOS` |
+
+### Live Production Products
+
+| Product | What it does | Stack |
+|---------|--------------|-------|
+| [**timkeypro.com**](https://timkeypro.com) | YouTube analytics SaaS shipping across Web, Electron Desktop, and an OAuth 2.0 remote Claude MCP server with bundled skills & contract tests | `Next.js 16` `React 19` `Cloudflare D1` `Electron` `MCP` `Polar` |
+| [**thuvienthayco.com**](https://thuvienthayco.com) | K-12 teacher content platform serving 20,300+ verified items backed by deterministic Python AST checks & 3-tier LLM-as-Judge quality pipelines | `React` `Hono` `Cloudflare Workers` `Python` `VietQR` |
+| [**drillcase.com**](https://drillcase.com) | Consulting & Big 4 timed test-prep digital store with edge APIs and webhook-verified licensing | `Next.js 16` `Hono` `Drizzle` `Cloudflare D1` `Firebase Auth` `Polar` |
+
+### Published PyPI Rust Engines (PyO3)
+
+Drop-in Rust replacements shipping prebuilt wheels and verified against upstream Python test suites:
+
+| Package | Replaces | Highlights | PyPI |
+|---------|----------|------------|------|
+| [**rsqlparse**](https://github.com/brixtonpham/rsqlparse) | `sqlparse` | Zero-dependency, linear-time `O(n)` parser (no backtracking regex) · up to 78x faster · 537/537 upstream tests | [PyPI](https://pypi.org/project/rsqlparse/) |
+| [**json-repair-rs**](https://github.com/brixtonpham/json-repair-rs) | `json-repair` | Zero-dependency Rust drop-in · up to 44x faster · 100% upstream core test pass rate | [PyPI](https://pypi.org/project/json-repair-rs/) |
+| [**ftfy-rs**](https://github.com/brixtonpham/ftfy-rs) | `ftfy` | Zero-dependency Rust mojibake fixer · up to 33x faster · 336/336 upstream tests | [PyPI](https://pypi.org/project/ftfy-rs/) |
+| [**jmespath-rs**](https://github.com/brixtonpham/jmespath-rs) | `jmespath` | Direct PyO3 traversal, zero reference cycles, GIL-free `search_json` | [PyPI](https://pypi.org/project/jmespath-rs/) |
+| [**tomlkit-rs**](https://github.com/brixtonpham/tomlkit-rs) | `tomlkit` | Style-preserving Rust drop-in backed by `toml_edit` and PyO3 | [PyPI](https://pypi.org/project/tomlkit-rs/) |
+
+<sub>Also prototyping linear-time NAPI-RS / PyO3 ports (<a href="https://github.com/brixtonpham/sanitize-html-rs">sanitize-html-rs</a>, <a href="https://github.com/brixtonpham/marked-rs">marked-rs</a>, <a href="https://github.com/brixtonpham/fast-xml-parser-rs">fast-xml-parser-rs</a>, <a href="https://github.com/brixtonpham/jsdiff-rs">jsdiff-rs</a>, <a href="https://github.com/brixtonpham/qs-rs">qs-rs</a>) targeting backtracking-regex DoS, OOM, and prototype-pollution classes.</sub>
+
+---
+
+## 📦 Open Source — Merged Upstream
+
+Selected merged fixes across AI sandboxes, MCP SDKs, security scanners, and developer tooling. Every row links to a merged PR.
+
+| Project | What I fixed | Lang | PR |
+|---------|--------------|------|----|
+| [**opensandbox-group/OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) ★ 18.5k | Reused persistent Jupyter kernel WebSockets per execution context instead of leaking connections | `Go` | [#3228](https://github.com/opensandbox-group/OpenSandbox/pull/3228) |
+| [**modelcontextprotocol/rust-sdk**](https://github.com/modelcontextprotocol/rust-sdk) ★ 4.2k | Rejected unsupported MCP protocol versions during client `initialize` negotiation | `Rust` | [#1603](https://github.com/modelcontextprotocol/rust-sdk/pull/1603) |
+| [**msoedov/agentic_security**](https://github.com/msoedov/agentic_security) ★ 2.1k | Patched Python `sys.addaudithook` DNS and `sendmsg` socket escapes in safe-mode sandbox | `Python` | [#464](https://github.com/msoedov/agentic_security/pull/464) |
+| [**sqlfluff/sqlfluff**](https://github.com/sqlfluff/sqlfluff) ★ 10.1k | Ported CP02 identifier capitalisation detection rule to the Rust engine | `Rust` | [#9419](https://github.com/sqlfluff/sqlfluff/pull/9419) |
+| [**superradcompany/microsandbox**](https://github.com/superradcompany/microsandbox) ★ 9.5k | Fixed CLI YAML parser to accept `network.tls.intercepted_ports` configs | `Rust` | [#2270](https://github.com/superradcompany/microsandbox/pull/2270) |
+| [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) ★ 4.9k | Refused symlink escapes in dashboard export & stripped webhook secrets from replay env (16 merged) | `Python` | [#85](https://github.com/pierridotite/mobile-agent-testers/pull/85) · [#84](https://github.com/pierridotite/mobile-agent-testers/pull/84) |
+| [**fallow-rs/fallow**](https://github.com/fallow-rs/fallow) ★ 5.5k | Recognized Bun `import.meta.dir` / `import.meta.path` and extractor edge cases (8 merged) | `Rust` | [#6643](https://github.com/fallow-rs/fallow/pull/6643) · [all](https://github.com/fallow-rs/fallow/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+| [**smol-machines/smolvm**](https://github.com/smol-machines/smolvm) ★ 7.4k | Added machine-command update support to `smolvm machine update` | `Rust` | [#2456](https://github.com/smol-machines/smolvm/pull/2456) |
+| [**MODSetter/SurfSense**](https://github.com/MODSetter/SurfSense) ★ 17.5k | Removed dead `template.system_role` and `llama.cpp` run-arg mismatches in local runtime | `Python` | [#2466](https://github.com/MODSetter/SurfSense/pull/2466) |
+| [**erkamyaman/safe-anything**](https://github.com/erkamyaman/safe-anything) ★ 1.2k | Added Go `CommandContext` & shell command-injection rules across 20 merged security PRs | `Rust` | [#680](https://github.com/erkamyaman/safe-anything/pull/680) · [all](https://github.com/erkamyaman/safe-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+| [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) ★ 17.3k | Multi-language project discovery (Go, Kotlin, Java, C#, Swift, PowerShell, C, Python — 40 merged) | `Rust` | [#2598](https://github.com/erkamyaman/rust-anything/pull/2598) · [all](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+
+<p>
+  <sub>
+  <!-- OSS-WORK:START -->
+  Merged upstream in <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham%20is:merged">ARTEX</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham%20is:merged">solidcraft</a>, <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham%20is:merged">dsh-purge</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham%20is:merged">OpenSandbox</a>, <a href="https://github.com/ersinkoc/phonebox/pulls?q=is:pr%20author:brixtonpham%20is:merged">phonebox</a>, <a href="https://github.com/MODSetter/SurfSense/pulls?q=is:pr%20author:brixtonpham%20is:merged">SurfSense</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">29 more</a>
+  <!-- OSS-WORK:END -->
+  </sub>
 </p>
 
-<p align="left">
-  <samp>
-    <!-- OSS-WORK:START -->
-    Merged upstream in <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham">dsh-purge</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/superradcompany/microsandbox/pulls?q=is:pr%20author:brixtonpham">microsandbox</a>, <a href="https://github.com/VUILabsAI/Luna-Translator/pulls?q=is:pr%20author:brixtonpham">Luna-Translator</a>, <a href="https://github.com/rlaope/oh-my-hermes/pulls?q=is:pr%20author:brixtonpham">oh-my-hermes</a>, <a href="https://github.com/PyO3/maturin/pulls?q=is:pr%20author:brixtonpham">maturin</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">10 more</a>
-    <!-- OSS-WORK:END --><br>
-    Rust · Python · TypeScript · Go · PyO3 · MCP
-  </samp>
-</p>
+---
 
-<p align="left">
-  <samp>
-    <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">merged prs</a> ·
-    <a href="https://github.com/brixtonpham?tab=repositories">repos</a> ·
-    <a href="https://x.com/brixtonpham">x</a>
-  </samp>
-</p>
+## 📈 Impact
 
-<p align="left">
-  <a href="https://github.com/erkamyaman/rust-anything/commits?author=brixtonpham"><img alt="Rust Anything Contributor" src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/brixtonpham/badge.svg" /></a>
-</p>
+Public upstream contributions counted via the GitHub API on 2026-12-18:
 
-<p align="left">
-  <sub><samp>2026-12-06 — handed almost the entire daily workflow over to an autonomous agent setup. smooth runs, clear roads, and the grit to go the distance.</samp></sub>
-</p>
+| Metric | Details |
+|--------|---------|
+| **147** merged public upstream PRs | Across **35** external repositories (**85.5%** merge rate on closed external PRs) — [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
+| **4** languages shipped upstream | **Rust** (`sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`, `fallow`, `safe-anything`, `rust-anything`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`agentic_security`, `SurfSense`, `oh-my-hermes`, `mobile-agent-testers`) · **TypeScript** (`oh-my-opencode-slim`, `Luna-Translator`, `opencode-mem`) |
+| **Shipped artifacts** | **5** published PyPI Rust wheels (`rsqlparse`, `json-repair-rs`, `ftfy-rs`, `jmespath-rs`, `tomlkit-rs`) · **3** live production SaaS apps · **5** flagship open-source tools |
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=brixtonpham&theme=tokyonight&hide_border=true" />
+    <img height="165" src="https://streak-stats.demolab.com/?user=brixtonpham&theme=default&hide_border=true" alt="GitHub Streak" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=brixtonpham&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brixtonpham&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
+  </picture>
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+### 🦀 Systems, AI Infra & Native Bindings
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=00D4AA)
+![PyO3](https://img.shields.io/badge/PyO3_%2F_Maturin-0F766E?style=for-the-badge&logo=rust&logoColor=white)
+![NAPI-RS](https://img.shields.io/badge/NAPI--RS-111827?style=for-the-badge&logo=nodedotjs&logoColor=68A063)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Apple Metal](https://img.shields.io/badge/Apple_Metal_%2F_CoreML-111111?style=for-the-badge&logo=apple&logoColor=white)
+
+### 🌐 Full-Stack, Edge & Automation
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite_%2F_Turso-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Playwright / CDP](https://img.shields.io/badge/Playwright_%2F_CDP-111827?style=for-the-badge&logo=googlechrome&logoColor=4285F4)
+![Claude Code](https://img.shields.io/badge/Claude_Code-111827?style=for-the-badge&logo=claude&logoColor=D97757)
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brixtonpham.dev@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/brixtonpham)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/brixtonpham)
+
+</div>
+
+---
 
 <details>
-<summary><samp>ô ăn quan</samp></summary>
+<summary>📋 <strong>Repository Index</strong> (25 original repos · 63 upstream forks)</summary>
+
+**Flagship systems, published PyPI packages & tools:**
+
+| # | Repository | Language | Description |
+|---|------------|----------|-------------|
+| 1 | [wardbox](https://github.com/brixtonpham/wardbox) | Rust | Local-first Mail & Calendar daemon and prompt-injection-hardened MCP gateway |
+| 2 | [agentvcr](https://github.com/brixtonpham/agentvcr) | Rust | Deterministic MCP flight recorder, replayer, fault injector & secret redactor |
+| 3 | [silicon-face](https://github.com/brixtonpham/silicon-face) | Rust / Python | Apple Silicon Metal/CoreML CV engine + 9-gate ONNX anti-deepfake forensics |
+| 4 | [rsqlparse](https://github.com/brixtonpham/rsqlparse) | Rust | Linear-time `O(n)` Rust drop-in for Python `sqlparse` (PyPI) |
+| 5 | [json-repair-rs](https://github.com/brixtonpham/json-repair-rs) | Rust | Zero-dependency Rust drop-in for Python `json-repair` (PyPI) |
+| 6 | [ftfy-rs](https://github.com/brixtonpham/ftfy-rs) | Rust | Zero-dependency Rust drop-in for Python `ftfy` (PyPI) |
+| 7 | [jmespath-rs](https://github.com/brixtonpham/jmespath-rs) | Rust | Direct PyO3 Rust drop-in for Python `jmespath` (PyPI) |
+| 8 | [tomlkit-rs](https://github.com/brixtonpham/tomlkit-rs) | Rust | Style-preserving Rust drop-in for Python `tomlkit` (PyPI) |
+| 9 | [blendfleet](https://github.com/brixtonpham/blendfleet) | Python | Distributed Blender render farm for Colab, Kaggle & local GPUs |
+| 10 | [spaceward](https://github.com/brixtonpham/spaceward) | Swift | macOS desktop naming, window hotkeys & live free-RAM menu-bar app |
+| 11 | [timkeypro-skills](https://github.com/brixtonpham/timkeypro-skills) | JavaScript | Open video workflow skills for Claude |
+| 12 | [muse2api-cli](https://github.com/brixtonpham/muse2api-cli) | Python | Unofficial CLI for generating Muse videos and images |
+| 13 | [brixtonpham](https://github.com/brixtonpham/brixtonpham) | Python | Profile README, automated OSS activity sync & interactive Ô ăn quan game |
+
+**Additional NAPI-RS / PyO3 parser & security prototypes (12 repos):**
+[sanitize-html-rs](https://github.com/brixtonpham/sanitize-html-rs) · [marked-rs](https://github.com/brixtonpham/marked-rs) · [fast-xml-parser-rs](https://github.com/brixtonpham/fast-xml-parser-rs) · [jsdiff-rs](https://github.com/brixtonpham/jsdiff-rs) · [qs-rs](https://github.com/brixtonpham/qs-rs) · [cron-parser-rs](https://github.com/brixtonpham/cron-parser-rs) · [jsonrepair-rs](https://github.com/brixtonpham/jsonrepair-rs) · [email-validator-rs](https://github.com/brixtonpham/email-validator-rs) · [markdown-it-rs](https://github.com/brixtonpham/markdown-it-rs) · [wcmatch-rs](https://github.com/brixtonpham/wcmatch-rs) · [mistune-rs](https://github.com/brixtonpham/mistune-rs) · [langchain-text-splitters-rs](https://github.com/brixtonpham/langchain-text-splitters-rs)
+
+**Upstream forks (63 repos):** [OpenSandbox](https://github.com/brixtonpham/OpenSandbox), [sqlfluff](https://github.com/brixtonpham/sqlfluff), [microsandbox](https://github.com/brixtonpham/microsandbox), [smolvm](https://github.com/brixtonpham/smolvm), [maturin](https://github.com/brixtonpham/maturin), [fallow](https://github.com/brixtonpham/fallow), [agentic_security](https://github.com/brixtonpham/agentic_security), [rust-anything](https://github.com/brixtonpham/rust-anything), [safe-anything](https://github.com/brixtonpham/safe-anything), [mobile-agent-testers](https://github.com/brixtonpham/mobile-agent-testers), and more.
+
+</details>
+
+---
+
+<details>
+<summary>🎮 <strong>Ô ăn quan</strong> — Play a live turn via GitHub Issues</summary>
 
 <!-- OANQUAN:START -->
 <div align="center">
@@ -79,3 +222,7 @@
 <!-- OANQUAN:END -->
 
 </details>
+
+<div align="center">
+  <sub><em>OSS activity auto-synced daily via GitHub Actions</em></sub>
+</div>
