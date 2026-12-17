@@ -15,7 +15,7 @@
 <p align="left">
   <samp>
     <!-- OSS-WORK:START -->
-    Merged upstream in <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham">dsh-purge</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is:pr%20author:brixtonpham">oh-my-opencode-slim</a>, <a href="https://github.com/superradcompany/microsandbox/pulls?q=is:pr%20author:brixtonpham">microsandbox</a>, <a href="https://github.com/VUILabsAI/Luna-Translator/pulls?q=is:pr%20author:brixtonpham">Luna-Translator</a>, <a href="https://github.com/rlaope/oh-my-hermes/pulls?q=is:pr%20author:brixtonpham">oh-my-hermes</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">8 more</a>
+    Merged upstream in <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham">dsh-purge</a>, <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is:pr%20author:brixtonpham">rust-anything</a>, <a href="https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is:pr%20author:brixtonpham">oh-my-opencode-slim</a>, <a href="https://github.com/superradcompany/microsandbox/pulls?q=is:pr%20author:brixtonpham">microsandbox</a>, <a href="https://github.com/VUILabsAI/Luna-Translator/pulls?q=is:pr%20author:brixtonpham">Luna-Translator</a>, <a href="https://github.com/rlaope/oh-my-hermes/pulls?q=is:pr%20author:brixtonpham">oh-my-hermes</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">9 more</a>
     <!-- OSS-WORK:END --><br>
     Rust · Python · TypeScript · Go · PyO3 · MCP
   </samp>
