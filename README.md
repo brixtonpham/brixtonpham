@@ -36,11 +36,10 @@
 | [**blendfleet**](https://github.com/brixtonpham/blendfleet) | Distributed Blender render farm routing frames across ephemeral Google Colab, Kaggle, and local Apple Silicon / NVIDIA GPUs | `Python` `GPU` `Blender` |
 | [**spaceward**](https://github.com/brixtonpham/spaceward) | Native Swift macOS menu-bar utility to name desktops, snap windows with hotkeys, and monitor live free RAM | `Swift` `macOS` |
 
-### Live Production Products
+### Live Production Product
 
 | Product | What it does | Stack |
 |---------|--------------|-------|
-| [**timkeypro.com**](https://timkeypro.com) | YouTube analytics SaaS shipping across Web, Electron Desktop, and an OAuth 2.0 remote Claude MCP server with bundled skills & contract tests | `Next.js 16` `React 19` `Cloudflare D1` `Electron` `MCP` `Polar` |
 | [**thuvienthayco.com**](https://thuvienthayco.com) | Vietnamese K-12 teacher platform serving 20,400+ verified items backed by deterministic Python AST checks & 3-tier LLM-as-Judge quality pipelines | `React` `Hono` `Cloudflare Workers` `Python` `VietQR` |
 
 ### Published PyPI Rust Engines (PyO3)
@@ -95,7 +94,7 @@ Public upstream contributions counted via the GitHub API on 2026-12-18:
 |--------|---------|
 | **147** merged public upstream PRs | Across **35** external repositories (**85.5%** merge rate on closed external PRs) — [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
 | **4** languages shipped upstream | **Rust** (`sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`, `fallow`, `safe-anything`, `rust-anything`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`agentic_security`, `SurfSense`, `oh-my-hermes`, `mobile-agent-testers`) · **TypeScript** (`oh-my-opencode-slim`, `Luna-Translator`, `opencode-mem`) |
-| **Shipped artifacts** | **5** published PyPI Rust wheels (`rsqlparse`, `json-repair-rs`, `ftfy-rs`, `jmespath-rs`, `tomlkit-rs`) · **2** live production web apps · **5** flagship open-source tools |
+| **Shipped artifacts** | **5** published PyPI Rust wheels (`rsqlparse`, `json-repair-rs`, `ftfy-rs`, `jmespath-rs`, `tomlkit-rs`) · **1** live production platform (`20,400+` verified items) · **5** flagship open-source tools |
 
 <div align="center">
   <picture>
