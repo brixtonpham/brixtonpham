@@ -79,7 +79,7 @@ Selected merged fixes across AI sandboxes, MCP SDKs, security scanners, and deve
 <p>
   <sub>
   <!-- OSS-WORK:START -->
-  Merged upstream in <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham%20is:merged">ARTEX</a>, <a href="https://github.com/can1357/oh-my-pi/pulls?q=is:pr%20author:brixtonpham%20is:merged">oh-my-pi</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham%20is:merged">solidcraft</a>, <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham%20is:merged">dsh-purge</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham%20is:merged">OpenSandbox</a>, <a href="https://github.com/ersinkoc/phonebox/pulls?q=is:pr%20author:brixtonpham%20is:merged">phonebox</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">30 more</a>
+  Merged upstream in <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham%20is:merged">ARTEX</a>, <a href="https://github.com/can1357/oh-my-pi/pulls?q=is:pr%20author:brixtonpham%20is:merged">oh-my-pi</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham%20is:merged">solidcraft</a>, <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham%20is:merged">dsh-purge</a>, <a href="https://github.com/ersinkoc/phonebox/pulls?q=is:pr%20author:brixtonpham%20is:merged">phonebox</a>, <a href="https://github.com/opensandbox-group/OpenSandbox/pulls?q=is:pr%20author:brixtonpham%20is:merged">OpenSandbox</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">30 more</a>
   <!-- OSS-WORK:END -->
   </sub>
 </p>
