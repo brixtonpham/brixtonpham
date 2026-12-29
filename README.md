@@ -66,7 +66,7 @@ Ranked inside the live GitHub sidebar Top-14 contributors across **10** active o
 
 | Project | Stars | Rank | Commits | Lang | Focus | Proof |
 |---------|------:|------|--------:|------|-------|-------|
-| [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ★ 18.6k | **`#8`** | **93** | `Rust` | Multi-language project discovery (Go, Kotlin, Java, C#, Swift, PowerShell, Ruby, C, Python) & hotpath replay | [contributors](https://github.com/erkamyaman/rust-anything/graphs/contributors) · [PRs](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+| [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ★ 18.7k | **`#8`** | **93** | `Rust` | Multi-language project discovery (Go, Kotlin, Java, C#, Swift, PowerShell, Ruby, C, Python) & hotpath replay | [contributors](https://github.com/erkamyaman/rust-anything/graphs/contributors) · [PRs](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**VUILabsAI/Luna-Translator**](https://github.com/VUILabsAI/Luna-Translator) | ★ 8.7k | **`#6`** | **6** | `TypeScript` | WAV replay cursor, live-sharing session guards & history persistence | [contributors](https://github.com/VUILabsAI/Luna-Translator/graphs/contributors) · [PRs](https://github.com/VUILabsAI/Luna-Translator/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**EL4CTEO/fast-anything**](https://github.com/EL4CTEO/fast-anything) | ★ 8.4k | **`#5`** | **10** | `Rust` / `TS` | Package-manager argv parsing, Windows shim probes & TS analysis | [contributors](https://github.com/EL4CTEO/fast-anything/graphs/contributors) · [PRs](https://github.com/EL4CTEO/fast-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**rlaope/oh-my-hermes**](https://github.com/rlaope/oh-my-hermes) | ★ 6.9k | **`#11`** | **18** | `Python` | Unattended PR delivery gate, git option guards & DAG batch linting | [contributors](https://github.com/rlaope/oh-my-hermes/graphs/contributors) · [PRs](https://github.com/rlaope/oh-my-hermes/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
@@ -109,8 +109,8 @@ Public upstream contributions counted via the GitHub API on 2026-12-29:
 
 | Metric | Details |
 |--------|---------|
-| **245** merged public upstream PRs | Across **44+** external repositories (**86%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
-| **10** Top-14 contributor ranks | `#8` `rust-anything` (18.6k★, 93 commits) · `#3` `mobile-agent-testers` (5.6k★) · `#4` `safe-anything` · `#5` `fast-anything` (8.4k★) · `#6` `Luna-Translator` (8.7k★) & `fallow` · `#10` `open-skydive` · `#11` `oh-my-hermes` (6.9k★) · `#12` `temps` · `#14` `agentic_security` |
+| **248** merged public upstream PRs | Across **44+** external repositories (**87%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
+| **10** Top-14 contributor ranks | `#8` `rust-anything` (18.7k★, 93 commits) · `#3` `mobile-agent-testers` (5.6k★) · `#4` `safe-anything` · `#5` `fast-anything` (8.4k★) · `#6` `Luna-Translator` (8.7k★) & `fallow` · `#10` `open-skydive` · `#11` `oh-my-hermes` (6.9k★) · `#12` `temps` · `#14` `agentic_security` |
 | **4** languages shipped upstream | **Rust** (`rust-anything`, `fallow`, `safe-anything`, `fast-anything`, `temps`, `sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`mobile-agent-testers`, `oh-my-hermes`, `agentic_security`, `SurfSense`) · **TypeScript** (`oh-my-pi`, `Luna-Translator`, `oh-my-opencode-slim`) |
 | **Shipped artifacts** | **5** published PyPI Rust wheels (`rsqlparse`, `json-repair-rs`, `ftfy-rs`, `jmespath-rs`, `tomlkit-rs`) · **1** live production platform (`20,400+` verified items) · **5** flagship open-source tools |
 
