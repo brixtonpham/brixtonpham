@@ -44,7 +44,7 @@
 
 ### Published PyPI Rust Engines (PyO3)
 
-Drop-in Rust replacements shipping prebuilt wheels and verified against upstream Python test suites (**5,222** organic 30d / **1,744** 7d downloads via PyPI Stats, verified `2026-12-30`):
+Drop-in Rust replacements shipping prebuilt wheels and verified against upstream Python test suites (**5,222** organic 30d / **1,744** 7d downloads via PyPI Stats, verified `2026-12-31`):
 
 | Package | Replaces | Highlights | 30d (7d) | Live Version & Downloads |
 |---------|----------|------------|---------:|--------------------------|
@@ -67,7 +67,7 @@ Drop-in Rust replacements shipping prebuilt wheels and verified against upstream
 
 ### 🏆 Core & Top-14 Contributors
 
-Ranked inside the live GitHub sidebar Top-14 contributors across **9** active open-source projects (verified `2026-12-30`):
+Ranked inside the live GitHub sidebar Top-14 contributors across **9** active open-source projects (verified `2026-12-31`):
 
 | Project | Stars | Rank | Commits | Lang | Focus | Proof |
 |---------|------:|------|--------:|------|-------|-------|
@@ -88,7 +88,7 @@ Additional merged upstream fixes across AI sandboxes, coding agents, MCP SDKs, a
 
 | Project | What I fixed | Lang | PR |
 |---------|--------------|------|----|
-| [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) ★ 42.2k | Aborted stalled `readBoundedBody` streams immediately on pre-aborted signals | `TypeScript` | [#23297](https://github.com/can1357/oh-my-pi/pull/23297) |
+| [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) ★ 42.3k | Aborted stalled `readBoundedBody` streams immediately on pre-aborted signals | `TypeScript` | [#23297](https://github.com/can1357/oh-my-pi/pull/23297) |
 | [**opensandbox-group/OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) ★ 18.7k | Reused persistent Jupyter kernel WebSockets per execution context instead of leaking connections | `Go` | [#3228](https://github.com/opensandbox-group/OpenSandbox/pull/3228) |
 | [**MODSetter/SurfSense**](https://github.com/MODSetter/SurfSense) ★ 17.6k | Removed dead `template.system_role` and `llama.cpp` run-arg mismatches in local runtime | `Python` | [#2466](https://github.com/MODSetter/SurfSense/pull/2466) |
 | [**alvinunreal/oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) ★ 10.7k | Scoped managed worktree ignores to `.git/info/exclude` & harness fixes (7 merged, `#30`) | `TypeScript` | [#2041](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2041) · [all](https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
@@ -110,11 +110,11 @@ Additional merged upstream fixes across AI sandboxes, coding agents, MCP SDKs, a
 
 ## 📈 Impact
 
-Public upstream contributions counted via the GitHub API on 2026-12-30:
+Public upstream contributions counted via the GitHub API on 2026-12-31:
 
 | Metric | Details |
 |--------|---------|
-| **265** merged public upstream PRs | Across **45+** external repositories (**87%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
+| **268** merged public upstream PRs | Across **45+** external repositories (**87%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
 | **9** Top-14 contributor ranks | `#7` `rust-anything` (18.9k★, 115 commits) · `#3` `mobile-agent-testers` (5.9k★) · `#4` `safe-anything` · `#5` `fast-anything` (8.7k★) · `#6` `Luna-Translator` (8.6k★) · `#7` `fallow` (5.6k★) · `#11` `open-skydive` · `#12` `oh-my-hermes` (7.0k★) & `temps` |
 | **4** languages shipped upstream | **Rust** (`rust-anything`, `fallow`, `safe-anything`, `fast-anything`, `temps`, `sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`mobile-agent-testers`, `oh-my-hermes`, `agentic_security`, `SurfSense`) · **TypeScript** (`oh-my-pi`, `Luna-Translator`, `oh-my-opencode-slim`) |
 | **Shipped artifacts** | **10** published PyPI Rust wheels (**5,222** organic 30d downloads: `jmespath-rs`, `rsqlparse`, `ftfy-rs`, `json-repair-rs`, `tomlkit-rs`, `email-validator-rs`, `mistune-rs`, `markdown-it-rs`, `wcmatch-rs`, `langchain-text-splitters-rs`) · **1** live production platform (`20,400+` verified items) · **5** flagship open-source tools |
