@@ -114,7 +114,7 @@ Public upstream contributions counted via the GitHub API on 2026-12-30:
 
 | Metric | Details |
 |--------|---------|
-| **257** merged public upstream PRs | Across **44+** external repositories (**87%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
+| **260** merged public upstream PRs | Across **44+** external repositories (**87%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
 | **10** Top-14 contributor ranks | `#8` `rust-anything` (18.8k★, 107 commits) · `#3` `mobile-agent-testers` (5.9k★) · `#4` `safe-anything` · `#5` `fast-anything` (8.6k★) · `#6` `Luna-Translator` (8.6k★) · `#7` `fallow` (5.6k★) · `#10` `open-skydive` · `#12` `oh-my-hermes` (7.0k★) & `temps` · `#14` `agentic_security` |
 | **4** languages shipped upstream | **Rust** (`rust-anything`, `fallow`, `safe-anything`, `fast-anything`, `temps`, `sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`mobile-agent-testers`, `oh-my-hermes`, `agentic_security`, `SurfSense`) · **TypeScript** (`oh-my-pi`, `Luna-Translator`, `oh-my-opencode-slim`) |
 | **Shipped artifacts** | **10** published PyPI Rust wheels (**5,222** organic 30d downloads: `jmespath-rs`, `rsqlparse`, `ftfy-rs`, `json-repair-rs`, `tomlkit-rs`, `email-validator-rs`, `mistune-rs`, `markdown-it-rs`, `wcmatch-rs`, `langchain-text-splitters-rs`) · **1** live production platform (`20,400+` verified items) · **5** flagship open-source tools |
