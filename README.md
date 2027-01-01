@@ -44,7 +44,7 @@
 
 ### Published PyPI Rust Engines (PyO3)
 
-Drop-in Rust replacements shipping prebuilt wheels and verified against upstream Python test suites (**5,519** organic 30d / **1,959** 7d downloads via PyPI Stats, verified `2027-01-01`):
+Drop-in Rust replacements shipping prebuilt wheels and verified against upstream Python test suites (**5,519** organic 30d / **1,959** 7d downloads via PyPI Stats, verified `2027-01-02`):
 
 | Package | Replaces | Highlights | 30d (7d) | Live Version & Downloads |
 |---------|----------|------------|---------:|--------------------------|
@@ -67,7 +67,7 @@ Drop-in Rust replacements shipping prebuilt wheels and verified against upstream
 
 ### 🏆 Core & Top-14 Contributors
 
-Ranked inside the live GitHub sidebar Top-14 contributors across **9** active open-source projects (verified `2027-01-01`):
+Ranked inside the live GitHub sidebar Top-14 contributors across **9** active open-source projects (verified `2027-01-02`):
 
 | Project | Stars | Rank | Commits | Lang | Focus | Proof |
 |---------|------:|------|--------:|------|-------|-------|
@@ -77,7 +77,7 @@ Ranked inside the live GitHub sidebar Top-14 contributors across **9** active op
 | [**rlaope/oh-my-hermes**](https://github.com/rlaope/oh-my-hermes) | ★ 7.0k | **`#12`** | **18** | `Python` | Unattended PR delivery gate, git option guards & DAG batch linting | [contributors](https://github.com/rlaope/oh-my-hermes/graphs/contributors) · [PRs](https://github.com/rlaope/oh-my-hermes/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**pierridotite/mobile-agent-testers**](https://github.com/pierridotite/mobile-agent-testers) | ★ 6.0k | **`#3`** | **32** | `Python` | Symlink/path-traversal hardening, secret scrubbing & agent trace parsers | [contributors](https://github.com/pierridotite/mobile-agent-testers/graphs/contributors) · [PRs](https://github.com/pierridotite/mobile-agent-testers/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**fallow-rs/fallow**](https://github.com/fallow-rs/fallow) | ★ 5.6k | **`#8`** | **10** | `Rust` | Built-in Analog plugin, Bun `import.meta` & Vitest mock classifiers | [contributors](https://github.com/fallow-rs/fallow/graphs/contributors) · [PRs](https://github.com/fallow-rs/fallow/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
-| [**msoedov/agentic_security**](https://github.com/msoedov/agentic_security) | ★ 2.1k | **`#15`** | **8** | `Python` | `sys.addaudithook` DNS & `sendmsg` socket sandbox escape fixes | [contributors](https://github.com/msoedov/agentic_security/graphs/contributors) · [PRs](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+| [**msoedov/agentic_security**](https://github.com/msoedov/agentic_security) | ★ 2.1k | **`#16`** | **8** | `Python` | `sys.addaudithook` DNS & `sendmsg` socket sandbox escape fixes | [contributors](https://github.com/msoedov/agentic_security/graphs/contributors) · [PRs](https://github.com/msoedov/agentic_security/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**erkamyaman/safe-anything**](https://github.com/erkamyaman/safe-anything) | ★ 1.4k | **`#5`** | **26** | `Rust` | Go `CommandContext`, shell injection & sensitive-file scanner rules | [contributors](https://github.com/erkamyaman/safe-anything/graphs/contributors) · [PRs](https://github.com/erkamyaman/safe-anything/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**gotempsh/temps**](https://github.com/gotempsh/temps) | ★ 1.2k | **`#13`** | **3** | `Rust` | SSRF URL validation, NUL-byte middleware & email syntax checks | [contributors](https://github.com/gotempsh/temps/graphs/contributors) · [PRs](https://github.com/gotempsh/temps/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**Valen-Team/open-skydive**](https://github.com/Valen-Team/open-skydive) | ★ 0.9k | **`#11`** | **9** | `JavaScript` | macOS AX accessibility bindings, OCR abort & SpeechPool drain guards | [contributors](https://github.com/Valen-Team/open-skydive/graphs/contributors) · [PRs](https://github.com/Valen-Team/open-skydive/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
@@ -88,15 +88,15 @@ Additional merged upstream fixes across AI sandboxes, coding agents, MCP SDKs, a
 
 | Project | What I fixed | Lang | PR |
 |---------|--------------|------|----|
-| [**affaan-m/ECC**](https://github.com/affaan-m/ECC) ★ 333.0k | Allowed safe file, branch, and test-runner names containing `truncate` in gateguard | `JavaScript` | [#4509](https://github.com/affaan-m/ECC/pull/4509) |
-| [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) ★ 98.7k | Preserve authInfo source when caller scopes array is empty | `TypeScript` | [#25160](https://github.com/cheaper-inference/OmniRoute/pull/25160) |
-| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) ★ 61.5k | Migrated `log.Printf` calls to structured `log/slog` across agent and cmd packages | `Go` | [#533](https://github.com/BaaRai/ARTEX/pull/533) |
+| [**affaan-m/ECC**](https://github.com/affaan-m/ECC) ★ 333.1k | Allowed safe file, branch, and test-runner names containing `truncate` in gateguard | `JavaScript` | [#4509](https://github.com/affaan-m/ECC/pull/4509) |
+| [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) ★ 98.8k | Preserve authInfo source when caller scopes array is empty | `TypeScript` | [#25160](https://github.com/cheaper-inference/OmniRoute/pull/25160) |
+| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) ★ 61.7k | Migrated `log.Printf` calls to structured `log/slog` across agent and cmd packages | `Go` | [#533](https://github.com/BaaRai/ARTEX/pull/533) |
 | [**can1357/oh-my-pi**](https://github.com/can1357/oh-my-pi) ★ 42.4k | Aborted stalled `readBoundedBody` streams and kept `withTimeout` promises observed on pre-aborted signals (2 merged) | `TypeScript` | [#23355](https://github.com/can1357/oh-my-pi/pull/23355) · [all](https://github.com/can1357/oh-my-pi/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
-| [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) ★ 23.9k | Moved `turn_to_parallel` and `tapered_flange_ends` across solidcore frame layers | `Rust` | [#21525](https://github.com/tangency-labs/solidcraft/pull/21525) |
 | [**kingcharleslzy-ai/dsh-purge**](https://github.com/kingcharleslzy-ai/dsh-purge) ★ 23.9k | Redacted auth credentials in drill reports and hardened symlink overlap checks in skills (2 merged) | `JavaScript` | [#521](https://github.com/kingcharleslzy-ai/dsh-purge/pull/521) · [all](https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
-| [**ersinkoc/phonebox**](https://github.com/ersinkoc/phonebox) ★ 21.6k | Scaled media playback position by active playback rate | `JavaScript` | [#621](https://github.com/ersinkoc/phonebox/pull/621) |
+| [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) ★ 23.9k | Moved `turn_to_parallel` and `tapered_flange_ends` across solidcore frame layers | `Rust` | [#21525](https://github.com/tangency-labs/solidcraft/pull/21525) |
+| [**ersinkoc/phonebox**](https://github.com/ersinkoc/phonebox) ★ 21.7k | Scaled media playback position by active playback rate | `JavaScript` | [#621](https://github.com/ersinkoc/phonebox/pull/621) |
 | [**opensandbox-group/OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) ★ 18.7k | Reused persistent Jupyter kernel WebSockets per context and hardened session-scoped egress checks (2 merged) | `Go` | [#3228](https://github.com/opensandbox-group/OpenSandbox/pull/3228) · [all](https://github.com/opensandbox-group/OpenSandbox/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
-| [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) ★ 17.9k | Percent-encoded REPL link targets, guarded health checks, and handled escaped quotes in secret scans (4 merged) | `Python` | [#354](https://github.com/kalil0321/reverse-api-engineer/pull/354) · [all](https://github.com/kalil0321/reverse-api-engineer/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
+| [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) ★ 18.2k | Percent-encoded REPL link targets, guarded health checks, and handled escaped quotes in secret scans (4 merged) | `Python` | [#354](https://github.com/kalil0321/reverse-api-engineer/pull/354) · [all](https://github.com/kalil0321/reverse-api-engineer/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
 | [**MODSetter/SurfSense**](https://github.com/MODSetter/SurfSense) ★ 17.8k | Removed unread `template.system_role` and `llama.cpp` run-arg mismatches in local runtime | `Python` | [#2466](https://github.com/MODSetter/SurfSense/pull/2466) |
 | [**ast-grep/ast-grep**](https://github.com/ast-grep/ast-grep) ★ 17.3k | Updated `last_end_line` when merging adjacent CLI matches | `Rust` | [#3209](https://github.com/ast-grep/ast-grep/pull/3209) |
 | [**alvinunreal/oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) ★ 10.7k | Scoped managed worktree ignores to `.git/info/exclude`, TUI/ast-grep & harness fixes (8 merged) | `TypeScript` | [#2041](https://github.com/alvinunreal/oh-my-opencode-slim/pull/2041) · [all](https://github.com/alvinunreal/oh-my-opencode-slim/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged) |
@@ -113,11 +113,11 @@ Additional merged upstream fixes across AI sandboxes, coding agents, MCP SDKs, a
 
 ## 📈 Impact
 
-Public upstream contributions counted via the GitHub API on 2027-01-01:
+Public upstream contributions counted via the GitHub API on 2027-01-02:
 
 | Metric | Details |
 |--------|---------|
-| **275** merged public upstream PRs | Across **48+** external repositories (**86%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
+| **278** merged public upstream PRs | Across **48+** external repositories (**86%+** merge rate on resolved external PRs) · [browse all](https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham) |
 | **9** Top-14 contributor ranks | `#6` `rust-anything` (19.1k★, 126 commits) · `#3` `mobile-agent-testers` (6.0k★) · `#5` `fast-anything` (8.8k★) & `safe-anything` · `#6` `Luna-Translator` (8.6k★) · `#8` `fallow` (5.6k★) · `#11` `open-skydive` · `#12` `oh-my-hermes` (7.0k★) · `#13` `temps` |
 | **4** languages shipped upstream | **Rust** (`rust-anything`, `fallow`, `safe-anything`, `fast-anything`, `temps`, `sqlfluff`, `microsandbox`, `rust-sdk`, `smolvm`, `maturin`) · **Go** (`OpenSandbox`, `radar`, `motty`) · **Python** (`mobile-agent-testers`, `oh-my-hermes`, `agentic_security`, `SurfSense`) · **TypeScript** (`oh-my-pi`, `Luna-Translator`, `oh-my-opencode-slim`) |
 | **Shipped artifacts** | **10** published PyPI Rust wheels (**5,519** organic 30d downloads: `jmespath-rs`, `rsqlparse`, `ftfy-rs`, `json-repair-rs`, `tomlkit-rs`, `email-validator-rs`, `mistune-rs`, `markdown-it-rs`, `wcmatch-rs`, `langchain-text-splitters-rs`) · **1** live production platform (`20,400+` verified items) · **5** flagship open-source tools |
