@@ -104,7 +104,7 @@ Additional merged upstream fixes across AI sandboxes, coding agents, MCP SDKs, a
 <p>
   <sub>
   <!-- OSS-WORK:START -->
-  Merged upstream in <a href="https://github.com/affaan-m/ECC/pulls?q=is:pr%20author:brixtonpham%20is:merged">ECC</a>, <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is:pr%20author:brixtonpham%20is:merged">OmniRoute</a>, <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham%20is:merged">ARTEX</a>, <a href="https://github.com/can1357/oh-my-pi/pulls?q=is:pr%20author:brixtonpham%20is:merged">oh-my-pi</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham%20is:merged">solidcraft</a>, <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham%20is:merged">dsh-purge</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">42 more</a>
+  Merged upstream in <a href="https://github.com/affaan-m/ECC/pulls?q=is:pr%20author:brixtonpham%20is:merged">ECC</a>, <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is:pr%20author:brixtonpham%20is:merged">OmniRoute</a>, <a href="https://github.com/BaaRai/ARTEX/pulls?q=is:pr%20author:brixtonpham%20is:merged">ARTEX</a>, <a href="https://github.com/can1357/oh-my-pi/pulls?q=is:pr%20author:brixtonpham%20is:merged">oh-my-pi</a>, <a href="https://github.com/kingcharleslzy-ai/dsh-purge/pulls?q=is:pr%20author:brixtonpham%20is:merged">dsh-purge</a>, <a href="https://github.com/tangency-labs/solidcraft/pulls?q=is:pr%20author:brixtonpham%20is:merged">solidcraft</a> and <a href="https://github.com/pulls?q=is%3Apr+author%3Abrixtonpham+is%3Amerged+-user%3Abrixtonpham">42 more</a>
   <!-- OSS-WORK:END -->
   </sub>
 </p>
